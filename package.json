@@ -1,0 +1,23 @@
+{
+  "name": "demo_1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/textsplitters": "^1.0.1",
+    "compute-cosine-similarity": "^1.1.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongodb": "^7.2.0",
+    "multer": "^2.1.1",
+    "openai": "^6.37.0",
+    "pdf-parse": "^1.1.1"
+  }
+}

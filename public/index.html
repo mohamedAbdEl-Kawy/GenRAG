@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Document Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar for File Upload -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-brain"></i>
+                <h2>DocuMind AI</h2>
+            </div>
+            
+            <div class="upload-section">
+                <h3>Document Source</h3>
+                <div class="upload-box" id="uploadBox">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <p>Drag & Drop your PDF here</p>
+                    <span>or</span>
+                    <button class="btn-primary" id="browseBtn">Browse File</button>
+                    <input type="file" id="fileInput" accept="application/pdf" hidden>
+                </div>
+                
+                <div id="uploadStatus" class="status-message hidden">
+                    <!-- Status will be injected here -->
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>Powered by OpenAI & Node.js</p>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h1>Document Chat</h1>
+                    <p id="currentDocText">No document uploaded yet</p>
+                </div>
+            </header>
+
+            <div class="chat-history" id="chatHistory">
+                <!-- Messages will appear here -->
+                <div class="message system-message">
+                    <div class="message-bubble">
+                        Welcome! Please upload a PDF document from the sidebar to begin analyzing it.
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <form id="chatForm">
+                    <input type="text" id="questionInput" placeholder="Ask a question about your document..." autocomplete="off" disabled>
+                    <button type="submit" id="sendBtn" disabled>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
